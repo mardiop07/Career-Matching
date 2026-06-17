@@ -1,0 +1,39 @@
+Samba Ndiaye
+Technicien Support IT / Réseau
+
+Profil
+Technicien informatique polyvalent avec 6 ans d’expérience en support utilisateurs (N1/N2), administration de postes Windows, gestion de parc et assistance réseau. Habitué aux environnements d’entreprise, au diagnostic rapide, à la résolution d’incidents et à la documentation.
+
+Compétences
+- Support utilisateurs N1/N2 (incident, ticketing, prise en main à distance)
+- Windows 10/11, Active Directory (création comptes, droits, GPO de base)
+- Réseaux : TCP/IP, DHCP, DNS, VLAN, Wi-Fi, routage simple
+- Outils : Microsoft 365, Teams, Outlook, Intune (bases)
+- Sécurité : bonnes pratiques, MFA, gestion mots de passe, sensibilisation
+- Matériel : imprimantes, PC, déploiement, imaging, dépannage
+
+Expériences professionnelles
+Technicien Support IT – Société Services&Co (2021 – aujourd’hui)
+- Traitement des tickets via GLPI/Jira (priorisation, suivi, escalade)
+- Diagnostic et résolution d’incidents postes, messagerie, accès réseau
+- Gestion du parc (inventaire, préparation de PC, déploiement)
+- Support à distance et sur site (utilisateurs multi-sites)
+- Rédaction de procédures et base de connaissances
+
+Technicien Informatique – Centre Hospitalier (2018 – 2021)
+- Assistance utilisateurs (personnel administratif et médical)
+- Maintenance du matériel, imprimantes, scanners, postes de travail
+- Support réseau local (switch, brassage, Wi-Fi, tests de connectivité)
+- Sensibilisation cybersécurité (phishing, bonnes pratiques)
+
+Formation
+BTS Services Informatiques aux Organisations (SIO)
+Option SISR (Solutions d’Infrastructure, Systèmes et Réseaux)
+
+Certifications / formations
+- ITIL Foundation (bases)
+- Notions Cisco CCNA (réseaux fondamentaux)
+
+Langues
+Français (courant)
+Anglais (technique)

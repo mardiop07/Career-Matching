@@ -1,0 +1,95 @@
+{
+  "name": "sender_feedback",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "feedback-start",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d3d79f21-ffaa-4a19-a651-54ebdcaf3098",
+      "name": "Webhook",
+      "webhookId": "a3740ddb-4439-48dc-a23c-15fdd7b18448"
+    },
+    {
+      "parameters": {
+        "amount": 1,
+        "unit": "minutes"
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        208,
+        0
+      ],
+      "id": "04528f14-a369-473c-b16c-494e919dc5d7",
+      "name": "Wait",
+      "webhookId": "7fcc3a37-c774-4aea-97f3-9356bd780a3f"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{$node[\"Webhook\"].json.body.email}}",
+        "subject": "Suivi de votre candidature",
+        "message": "=<p>Bonjour,</p>  <p> Nous souhaitions savoir si vous avez reçu une réponse de l’entreprise suite à votre candidature. </p>  <p> <a href=\"http://localhost:5678/webhook/feedback?email={{$json.body.email}}&label=1&cv_id={{$json.body.cv_id}}&job_id={{$json.body.job_id}}&score={{$json.body.score}}\"> ✅ Oui, j’ai reçu une réponse </a> </p>  <p> <a href=\"http://localhost:5678/webhook/feedback?email={{$json.body.email}}&label=0&cv_id={{$json.body.cv_id}}&job_id={{$json.body.job_id}}&score={{$json.body.score}}\n\"> ❌ Non, aucune réponse pour l’instant </a> </p>  <p> Merci pour votre retour,<br/>  </p>",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        416,
+        0
+      ],
+      "id": "36449c00-84e2-4a98-ab02-576bf8d69526",
+      "name": "Send a message",
+      "webhookId": "07da8417-5354-4873-a043-dd3ee5ce14b9",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "mVYlZKVqukYACTbh",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false
+  },
+  "versionId": "e307b463-7e14-463c-bf55-fcdc206f07ec",
+  "meta": {
+    "instanceId": "198aec01ba524767a8816a1768f32a3714e7a25582497b96106ac1accbcd4acd"
+  },
+  "id": "4LquCkTancuwEZgFZUC4N",
+  "tags": []
+}

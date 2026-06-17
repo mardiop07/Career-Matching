@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Career Matching</title>
+
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script src="/assets/app.js" defer></script>
+</head>
+
+<body>
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#accueil">
+      <span class="brand__dot"></span>
+      <span class="brand__name">Career Matching</span>
+    </a>
+
+    <nav class="nav__links">
+      <a href="#accueil">Accueil</a>
+      <a href="#matching">Matching</a>
+      <a href="#agent">Agent IA</a>
+      <a href="#about">Qui sommes-nous ?</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ACCUEIL -->
+<section class="hero" id="accueil">
+  <div class="container hero__grid">
+    <div>
+      <h1>Career Matching</h1>
+      <p class="lead">
+        Un assistant de carrière intelligent qui analyse la compatibilité entre ton CV et une offre,
+        explique le score, puis t’aide à candidater plus efficacement. </p>
+
+      <div class="hero__actions">
+        <a class="btn" href="#matching">Lancer un matching</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATCHING -->
+<section class="section" id="matching">
+  <div class="container">
+    <h2>Matching CV ↔ Offre d’emploi</h2>
+    <p class="muted">Importe ton CV en PDF et colle l’URL de l’offre à analyser.</p>
+
+    <div class="grid2">
+
+      <div class="card">
+        <h3>Ton CV (PDF uniquement)</h3>
+        <input type="file" id="cvFile" accept="application/pdf" class="file-input" />
+        <p class="muted small">Format accepté : PDF uniquement.</p>
+      </div>
+
+      <div class="card">
+        <h3>URL de l’offre</h3>
+        <input type="url" id="jobUrl" class="input" placeholder="https://exemple.com/offre-emploi" />
+      </div>
+
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="btnMatch">Lancer le matching</button>
+    </div>
+</section>
+
+<!-- AGENT IA -->
+<!-- QUI SOMMES NOUS -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-head">
+      <h2>Qui sommes-nous ?</h2>
+      <p class="about-subtitle">
+        Nous sommes étudiantes en <b>M2 Data Science</b> à l’Université Lyon 1. Ce projet a été réalisé dans le cadre de nos études
+        afin d’explorer concrètement le Machine Learning, le MLOps et l’IA générative appliqués au recrutement. Nous serons ravies d’échanger avec vous si vous souhaitez discuter du projet ou de nos travaux 😊
+      </p>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- 1 -->
+      <article class="team-card">
+        <div class="team-avatar" aria-hidden="true">MD</div>
+        <div class="team-info">
+          <h3>Mariama DIOP</h3>
+          <div class="team-links">
+            <a href="https://github.com/mardiop07" target="_blank" rel="noopener" title="GitLab / GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21.6l4.2-12.9H7.8L12 21.6zM2.4 8.7l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3H2.4zm13.2 0l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3h-5.6z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/mariama-f-s-diop/" target="_blank" rel="noopener" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.8v2.1h.1c.5-1 1.9-2.1 3.9-2.1 4.2 0 5 2.8 5 6.4V24h-4v-7.5c0-1.8 0-4.1-2.5-4.1s-2.9 2-2.9 4v7.6h-4V8.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="team-card">
+        <div class="team-avatar" aria-hidden="true">NS</div>
+        <div class="team-info">
+          <h3>Nassime SAIL</h3>
+          <div class="team-links">
+            <a href="#" target="_blank" rel="noopener" title="GitLab">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21.6l4.2-12.9H7.8L12 21.6zM2.4 8.7l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3H2.4zm13.2 0l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3h-5.6z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/nassima-s-47915419a/" target="_blank" rel="noopener" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.8v2.1h.1c.5-1 1.9-2.1 3.9-2.1 4.2 0 5 2.8 5 6.4V24h-4v-7.5c0-1.8 0-4.1-2.5-4.1s-2.9 2-2.9 4v7.6h-4V8.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="team-card">
+        <div class="team-avatar" aria-hidden="true">SH</div>
+        <div class="team-info">
+          <h3>Sonia HADJAB</h3>
+          <div class="team-links">
+            <a href="#" target="_blank" rel="noopener" title="GitLab">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21.6l4.2-12.9H7.8L12 21.6zM2.4 8.7l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3H2.4zm13.2 0l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3h-5.6z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/sonia-hadjab-173b07259/" target="_blank" rel="noopener" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.8v2.1h.1c.5-1 1.9-2.1 3.9-2.1 4.2 0 5 2.8 5 6.4V24h-4v-7.5c0-1.8 0-4.1-2.5-4.1s-2.9 2-2.9 4v7.6h-4V8.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="team-card">
+        <div class="team-avatar" aria-hidden="true">MA</div>
+        <div class="team-info">
+          <h3>Martina AGÜERA</h3>
+          <div class="team-links">
+            <a href="https://github.com/marti1310" target="_blank" rel="noopener" title="GitLab">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21.6l4.2-12.9H7.8L12 21.6zM2.4 8.7l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3H2.4zm13.2 0l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3h-5.6z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/martina-ag%C3%BCera-3a1683323/" target="_blank" rel="noopener" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.8v2.1h.1c.5-1 1.9-2.1 3.9-2.1 4.2 0 5 2.8 5 6.4V24h-4v-7.5c0-1.8 0-4.1-2.5-4.1s-2.9 2-2.9 4v7.6h-4V8.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="team-card">
+        <div class="team-avatar" aria-hidden="true">ND</div>
+        <div class="team-info">
+          <h3>Nysrine DIRA</h3>
+          <div class="team-links">
+            <a href="https://forge.univ-lyon1.fr/p1920112" target="_blank" rel="noopener" title="GitLab">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21.6l4.2-12.9H7.8L12 21.6zM2.4 8.7l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3H2.4zm13.2 0l2.1-6.3c.1-.3.4-.5.7-.5s.6.2.7.5l2.1 6.3h-5.6z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/nysrine-d-a00b74213/" target="_blank" rel="noopener" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.8v2.1h.1c.5-1 1.9-2.1 3.9-2.1 4.2 0 5 2.8 5 6.4V24h-4v-7.5c0-1.8 0-4.1-2.5-4.1s-2.9 2-2.9 4v7.6h-4V8.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+<section class="section" id="result" style="display:none;">
+  <div class="container">
+    <h2>Résultat du matching</h2>
+    <p class="muted" id="resultMeta"></p>
+
+    <div class="card card--shadow" style="margin-top:16px;">
+      <h3>Score</h3>
+      <div id="resultContent" class="muted">Chargement…</div>
+    </div>
+
+    <div class="actions" style="margin-top:18px;">
+      <a class="btn btn--ghost" href="#matching" id="btnBack">← Retour</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span class="muted">© 2026 • Career Matching</span>
+    <span class="muted">Projet MLops</span>
+  </div>
+</footer>
+
+</body>
+</html>

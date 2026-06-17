@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+
+numpy<2
+joblib
+scikit-learn
+streamlit
+
+sentence-transformers
+
+requests
+beautifulsoup4
+pypdf
+python-multipart
+
+google-search-results
+python-dotenv

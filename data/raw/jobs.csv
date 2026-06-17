@@ -1,0 +1,22 @@
+job_id,job_title,company,location,contract_type,experience_level,skills,job_description,source
+1,Data Scientist Intern,Capgemini,Paris France,Stage,Bac+4/Bac+5,"Python, Machine Learning, Pandas","Participation à des projets data science : préparation des données, modélisation et restitution.",LinkedIn
+2,NLP Intern,Startup IA,Paris France,Stage,Bac+4/Bac+5,"Python, NLP, Transformers","Travail sur des modèles NLP, analyse de texte et intégration de modèles de langage.",LinkedIn
+3,Data Analyst Intern,Banque X,Lyon France,Stage,Bac+3/Bac+4,"SQL, Python, Power BI",Analyse de données financières et création de tableaux de bord.,Indeed
+4,MLOps Intern,Tech Startup,Paris France,Stage,Bac+5,"Python, Docker, FastAPI",Mise en place de pipelines MLOps et déploiement de modèles.,WelcomeToTheJungle
+5,Software Engineer Intern,ESN Tech,Paris France,Stage,Bac+4,"Python, Java, Git",Développement d’applications et participation à des projets logiciels.,LinkedIn
+6,Marketing Intern,Agence Marketing,Paris France,Stage,Bac+3,"Marketing digital, Communication",Participation aux campagnes marketing et à la communication digitale.,Indeed
+7,Business Analyst Intern,Conseil Plus,Paris France,Stage,Bac+4,"Excel, Analyse, Reporting",Analyse des processus métiers et aide à la décision.,LinkedIn
+8,Finance Intern,Cabinet Finance,Lyon France,Stage,Bac+4,"Finance, Excel, Analyse",Analyse financière et participation aux missions d’audit.,Indeed
+9,HR Intern,RH Solutions,Paris France,Stage,Bac+3,"Ressources humaines, Recrutement",Participation aux processus de recrutement et gestion RH.,WelcomeToTheJungle
+10,Supply Chain Intern,Logistics Corp,Lille France,Stage,Bac+4,"Supply chain, Excel, Analyse",Optimisation des flux logistiques et analyse des stocks.,LinkedIn
+11,Healthcare Data Intern,Centre Hospitalier,Marseille France,Stage,Bac+4/Bac+5,"Analyse de données, Santé, Excel",Analyse de données hospitalières pour améliorer la qualité des soins et le pilotage des activités.,Indeed
+12,Biomedical Engineering Intern,MedTech Solutions,Grenoble France,Stage,Bac+5,"Ingénierie biomédicale, Capteurs, Tests",Participation au développement et à la validation de dispositifs médicaux.,LinkedIn
+13,Civil Engineering Intern,BTP Ingénierie,Bordeaux France,Stage,Bac+4,"Génie civil, AutoCAD, Gestion de projet",Participation à la conception et au suivi de projets de construction.,Indeed
+14,Energy Systems Intern,Green Energy,Nantes France,Stage,Bac+4/Bac+5,"Énergie, Analyse, Modélisation",Analyse des performances énergétiques et contribution à des projets de transition énergétique.,WelcomeToTheJungle
+15,Environmental Analyst Intern,EcoConsult,Rennes France,Stage,Bac+4,"Environnement, Analyse, Reporting",Analyse d’impacts environnementaux et participation aux études réglementaires.,Indeed
+16,Industrial Quality Intern,Manufacturing Group,Strasbourg France,Stage,Bac+3/Bac+4,"Qualité, Processus industriels, Audit",Suivi des indicateurs qualité et participation aux démarches d’amélioration continue.,LinkedIn
+17,Transport Planning Intern,Urban Mobility,Toulouse France,Stage,Bac+4,"Transport, Analyse, SIG",Analyse des flux de transport et aide à la planification urbaine.,Indeed
+18,Mechanical Engineering Intern,Industrial Tech,Clermont-Ferrand France,Stage,Bac+4/Bac+5,"Mécanique, CAO, Tests",Conception et tests de composants mécaniques pour applications industrielles.,WelcomeToTheJungle
+19,Avocat / Avocate en droit des affaires,Cabinet Juridique Martin,Paris France,CDI,Bac+5,"Droit des affaires, Droit des sociétés, Rédaction de contrats, Contentieux","Conseil juridique aux entreprises en droit des affaires. Rédaction et analyse de contrats commerciaux, gestion de dossiers de contentieux et accompagnement juridique des sociétés.",LinkedIn
+20,Cuisinier / Chef de partie,Restaurant Le Gourmet,Lyon France,CDI,CAP/BEP,"Cuisine, Gestion de cuisine, HACCP, Travail en équipe","Préparation et dressage des plats dans un restaurant traditionnel. Participation à l’élaboration des menus, gestion des stocks et respect des normes d’hygiène et de sécurité alimentaire.",Indeed
+21,Technicien Support Informatique / Réseau,Services IT Solutions,Paris France,CDI,Bac+2/Bac+3,"Support IT, Windows, Réseaux, Ticketing, Active Directory","Support utilisateurs niveau 1 et 2, gestion des incidents, maintenance des postes informatiques et assistance réseau. Participation à la documentation et à l’amélioration des procédures.",WelcomeToTheJungle

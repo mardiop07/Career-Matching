@@ -1,0 +1,23 @@
+=== PROFILE ===
+Étudiant en informatique spécialisé en développement logiciel.
+
+=== SKILLS ===
+Python
+Java
+Git
+SQL
+Algorithmique
+
+=== EDUCATION ===
+Master Informatique | Université Claude Bernard Lyon 1 | 2024 - 2025
+Licence Informatique | Université X | 2021 - 2024
+
+=== EXPERIENCE ===
+Software Development Project
+- Développement d’applications en Python et Java
+- Utilisation de Git pour le versioning
+- Travail en équipe sur des projets académiques
+
+=== INTERESTS ===
+Stage en développement logiciel
+Stage en data engineering

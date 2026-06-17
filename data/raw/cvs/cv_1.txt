@@ -1,0 +1,36 @@
+=== PROFILE ===
+Étudiante en Master 2 Data Science à l’Université Claude Bernard Lyon 1.
+Intéressée par l’analyse de données, le machine learning et le NLP.
+
+=== SKILLS ===
+Python
+Machine Learning
+NLP
+Pandas
+Scikit-learn
+SQL
+Docker
+
+=== EDUCATION ===
+Master 2 Data Science | Université Claude Bernard Lyon 1 | 2025 - 2026
+Master 1 Informatique | Université Claude Bernard Lyon 1 | 2024 - 2025
+Licence Génie Logiciel | UIDT (Sénégal) | 2018 - 2022
+
+=== EXPERIENCE ===
+Data Science Project
+- Analyse de données multi-sources
+- Développement de modèles de machine learning
+- Visualisation et restitution des résultats
+
+NLP Project
+- Prétraitement de textes
+- Utilisation de modèles Transformers
+- Évaluation des performances
+
+=== INTERESTS ===
+Stage en Data Science
+Stage en NLP
+Stage en MLOps
+
+=== AVAILABILITY ===
+Stage de 6 mois à partir de mars 2026

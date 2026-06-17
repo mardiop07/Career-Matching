@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Data (on ne versionne pas les gros fichiers / données sensibles)
+# Data
+data/processed/
+data/ref_data.csv
+
+
+# Artifacts - on ignore les futurs modèles expérimentaux
+artifacts/experiment_*
+artifacts/tmp_*
+
+
+# Logs
+*.log
+
+# Versonner des fichiers CSV 
+!data/example_ref_data.csv
+
+#Docker 
+__pycache__/
+*.pytest_cache/

@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  serving-api:
+    build:
+      context: .
+      dockerfile: serving/Dockerfile
+    container_name: serving-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    environment:
+      - N8N_AGENT_WEBHOOK_URL=http://n8n:5678/webhook/0bb763e2-0247-4b9c-a048-c77bdf355641
+    depends_on:
+      - n8n
+
+  front:
+    build:
+      context: .
+      dockerfile: career_matching/Dockerfile
+    container_name: front
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - API_BASE=http://serving-api:8000
+    depends_on:
+      - serving-api
+
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: n8n-ml
+    ports:
+      - "5678:5678"
+    env_file:
+      - agent/.env
+    environment:
+      - N8N_HOST=n8n
+      - N8N_PORT=5678
+      - N8N_AUTH_ACTIVE=false
+      - N8N_PROTOCOL=http
+      - N8N_EDITOR_BASE_URL=http://localhost:5678/
+      - WEBHOOK_URL=http://localhost:5678/
+      - GENERIC_TIMEZONE=Europe/Paris
+    extra_hosts:
+    - "host.docker.internal:host-gateway"
+    volumes:
+      - n8n_data:/home/node/.n8n
+    restart: unless-stopped
+
+volumes:
+  n8n_data:

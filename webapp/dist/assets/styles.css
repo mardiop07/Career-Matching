@@ -1,0 +1,270 @@
+:root{
+  --bg:#0b1220;
+  --card:#0f1a2e;
+  --text:#e7eefc;
+  --muted:#a9b7d2;
+  --line:rgba(255,255,255,.08);
+  --accent:#6ea8fe;
+  --accent2:#8b5cf6;
+  --radius:18px;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial}
+body{background:radial-gradient(1200px 600px at 20% 10%, rgba(110,168,254,.18), transparent 55%),
+                 radial-gradient(900px 500px at 85% 20%, rgba(139,92,246,.18), transparent 55%),
+                 var(--bg);
+     color:var(--text);}
+
+a{color:inherit;text-decoration:none}
+.container{max-width:1000px;margin:0 auto;padding:0 18px}
+
+.nav{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.7);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav__inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700}
+.brand__dot{width:10px;height:10px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.nav__links{display:flex;gap:16px;align-items:center}
+.nav__links a{color:var(--muted);font-weight:600}
+.nav__links a:hover{color:var(--text)}
+
+.hero{padding:56px 0 22px}
+.hero__grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:start}
+@media (max-width: 900px){.hero__grid{grid-template-columns:1fr}}
+
+.badge{display:inline-flex;gap:10px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);margin:0 0 14px}
+h1{font-size:44px;line-height:1.08;margin:0 0 12px}
+@media (max-width: 900px){h1{font-size:34px}}
+.lead{color:var(--muted);font-size:16px;line-height:1.6;margin:0 0 18px}
+
+.hero__actions{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+@media (max-width: 900px){.kpis{grid-template-columns:1fr}}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(255,255,255,.03)}
+.kpi__label{color:var(--muted);font-size:12px}
+.kpi__value{font-weight:800;font-size:18px;margin-top:4px}
+
+.section{padding:34px 0}
+.section__head{margin-bottom:12px}
+h2{font-size:26px;margin:0 0 10px}
+h3{margin:0 0 10px}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width: 900px){.grid3,.grid2{grid-template-columns:1fr}}
+
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:rgba(255,255,255,.03)}
+.card--shadow{box-shadow:0 18px 60px rgba(0,0,0,.35)}
+
+.muted{color:var(--muted)}
+.small{font-size:12px}
+
+.btn{
+  appearance:none;border:1px solid transparent;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:#071022;font-weight:800;border-radius:14px;
+  padding:10px 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;
+}
+.btn:hover{filter:brightness(1.05)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+
+.btn--ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.btn--ghost:hover{border-color:rgba(255,255,255,.18)}
+.btn--small{padding:8px 10px;border-radius:12px;font-size:13px}
+
+.textarea,.input{
+  width:100%;border-radius:14px;border:1px solid var(--line);
+  background:rgba(0,0,0,.25);color:var(--text);
+  padding:12px;outline:none;
+}
+.textarea{min-height:220px;resize:vertical}
+
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.actions{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  margin:16px 0;
+}
+
+.offers{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.offer{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(0,0,0,.18)}
+.offer .input{margin-bottom:8px}
+.offer .textarea{min-height:140px}
+
+.tableWrap{overflow:auto;border-radius:14px;border:1px solid var(--line)}
+.table{width:100%;border-collapse:collapse;min-width:520px;background:rgba(0,0,0,.15)}
+.table th,.table td{padding:12px;border-bottom:1px solid var(--line);text-align:left}
+.table th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.pill{border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);font-size:12px}
+.status{margin:10px 0 0;color:var(--muted)}
+.mini{margin:10px 0 0;border-top:1px solid var(--line);padding-top:10px}
+.mini__row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.08)}
+.footer{border-top:1px solid var(--line);padding:18px 0;margin-top:26px}
+.footer__inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.social-links {
+  display: flex;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: inherit;
+}
+
+.social-links svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  opacity: 0.85;
+}
+
+.social-links a:hover svg {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* --- About / Team (pro, sans gros cadres) --- */
+.about-head {
+  max-width: 900px;
+  margin-bottom: 18px;
+}
+
+.about-subtitle {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.team-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 14px;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 16px;
+  background: transparent;     
+  width:100%;
+  max-width:340px;         
+}
+
+.team-card:hover {
+  border-color: rgba(255,255,255,.16);
+}
+
+.team-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  letter-spacing: .02em;
+  background: rgba(110,168,254,.14);
+  border: 1px solid rgba(255,255,255,.10);
+}
+
+.team-info h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.team-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.team-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.03);
+}
+
+.team-links a:hover {
+  border-color: rgba(255,255,255,.18);
+  background: rgba(255,255,255,.06);
+}
+
+.team-links svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  opacity: .9;
+}
+
+/* FIX si un style global agrandit les SVG */
+.team-links svg {
+  width: 18px !important;
+  height: 18px !important;
+  min-width: 18px;
+  min-height: 18px;
+  display: block;
+}
+
+.about-note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+/* ===== TEAM GRID : 3 en haut, 2 centrées en bas (5 cards) ===== */
+/* ===== TEAM GRID : 3 en haut, 2 parfaitement centrées en bas ===== */
+.team-grid{
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.team-card{
+  grid-column: span 2;      /* chaque carte occupe 2 colonnes */
+  max-width: 340px;
+  width: 100%;
+  justify-self: center;
+}
+
+/* Placement ligne du bas */
+.team-grid > .team-card:nth-child(4){
+  grid-column: 2 / span 2;  /* entre carte 1 et 2 */
+}
+
+.team-grid > .team-card:nth-child(5){
+  grid-column: 4 / span 2;  /* entre carte 2 et 3 */
+}
+
+/* Mobile */
+@media (max-width: 900px){
+  .team-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .team-card{
+    grid-column: auto;
+  }
+}
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.brand__logo {
+  height: 42px;          /* taille idéale pour la navbar */
+  width: auto;
+  object-fit: contain;
+}

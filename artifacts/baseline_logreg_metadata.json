@@ -1,0 +1,19 @@
+{
+    "model_name": "LogisticRegression (baseline)",
+    "date": "2026-01-28T08:30:30.992328",
+    "n_samples": 79,
+    "n_features": 769,
+    "metrics": {
+        "balanced_accuracy": 0.6519607843137255,
+        "precision_1": 0.5,
+        "recall_1": 0.3333333333333333,
+        "f1_1": 0.4
+    },
+    "model_version": "v1.11-retrained",
+    "notes": "Retraining automatique Human-in-the-Loop",
+    "metrics_at_threshold": {
+        "threshold": 0.3,
+        "accuracy": 0.7848101265822784,
+        "f1": 0.6382978723404256
+    }
+}

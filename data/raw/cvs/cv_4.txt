@@ -1,0 +1,20 @@
+=== PROFILE ===
+Étudiant en finance et analyse financière.
+
+=== SKILLS ===
+Finance
+Analyse financière
+Excel
+Reporting
+
+=== EDUCATION ===
+Master Finance | Université Z | 2023 - 2025
+
+=== EXPERIENCE ===
+Finance Project
+- Analyse financière
+- Reporting et aide à la décision
+
+=== INTERESTS ===
+Stage en finance
+Stage en conseil

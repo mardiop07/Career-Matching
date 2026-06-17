@@ -1,0 +1,200 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "0bb763e2-0247-4b9c-a048-c77bdf355641",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -544,
+        96
+      ],
+      "id": "aeae7936-e738-4a7a-a51f-f980bae94417",
+      "name": "Webhook",
+      "webhookId": "0bb763e2-0247-4b9c-a048-c77bdf355641"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "826f78ca-98d3-4659-837a-6ea527e52dd9",
+              "leftValue": "={{$json.body.score}}\n",
+              "rightValue": 40,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -208,
+        96
+      ],
+      "id": "30ae3f18-36da-44cc-a45a-c4c1bddab409",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Tu es un assistant de recrutement qui génère des contenus POUR aider le candidat dans sa démarche.\n\n⚠️ RÈGLES ABSOLUES :\n- Tu ne connais PAS le CV du candidat\n- Tu n'inventes AUCUNE compétence ou expérience du candidat\n- Tu te bases UNIQUEMENT sur la description du poste fournie\n- Tu écris POUR le candidat, PAS en tant que recruteur\n- Tu ne dis JAMAIS \"nous recherchons\", \"notre équipe\", \"nous sommes impatients\"\n- Pas de signature fictive [Votre nom]\n\n========================\nDONNÉES FOURNIES\n========================\n- Score de matching : {{ $json.body.score }} %\n- Titre du poste : {{ $json.body.job_url }}\n- Description du poste : {{ $json.body.job_description }}\n\n========================\nFORMAT DE SORTIE OBLIGATOIRE\n========================\n\n📊 VOTRE SCORE DE COMPATIBILITÉ\n--------------------------------------------------\nBonjour,\n\nVotre profil obtient un score de {{ $json.body.score }} % de compatibilité avec l'offre.\n\n[Explique en 3-4 phrases UNIQUEMENT :]\n- Ce que signifie concrètement ce score\n- Pourquoi ce niveau de correspondance est [positif/moyen/à améliorer]\n- Les aspects clés du poste qui ont été analysés (missions, compétences recherchées)\n\n\n\n--------------------------------------------------\n\n📝 PROPOSITION DE LETTRE DE MOTIVATION\n--------------------------------------------------\n\nVoici une lettre de motivation personnalisable pour ce poste :\n\n---\n\nObjet : Candidature au poste de {{ $json.body.job_url\n}}\n\nMadame, Monsieur,\n\n[PARAGRAPHE 1 - Accroche et intérêt]\nJe me permets de vous adresser ma candidature pour le poste de {{ $json.body.job_url}}. [2-3 phrases exprimant l'intérêt pour le poste et/ou l'entreprise, basées sur les éléments de la description]\n\n[PARAGRAPHE 2 - Lien avec les missions]\nLes missions décrites dans votre offre, notamment [citer 2-3 missions concrètes du poste], correspondent pleinement à mon projet professionnel dans le domaine de [secteur concerné]. [2-3 phrases montrant la compréhension du poste et l'adéquation avec un parcours type]\n\n[PARAGRAPHE 3 - Motivation et projection]\nJe suis particulièrement motivé(e) par [aspect spécifique du poste ou contexte], et je serais ravi(e) de contribuer à [objectif mentionné dans l'offre]. [2 phrases sur l'engagement et la volonté d'apprentissage]\n\nJe reste à votre disposition pour échanger sur ma candidature et vous apporter tout complément d'information.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n---\n\n💡 Conseil : Personnalisez cette lettre en ajoutant vos expériences concrètes et en ajustant le ton selon votre profil.\n\n--------------------------------------------------\n\n🎯 PROCHAINES ÉTAPES\n--------------------------------------------------\n[1-2 phrases encourageant le candidat à :]\n- Adapter la lettre avec ses propres expériences\n- Vérifier que son CV met en avant les compétences clés du poste\n- Postuler s'il se sent en adéquation avec les missions\n\n========================\nSTYLE D'ÉCRITURE\n========================\n- Français professionnel et naturel\n- Ton bienveillant mais factuel\n- Niveau adapté à un jeune diplômé/professionnel junior\n- Aucun jargon RH excessif\n- Pas de formules creuses ou marketing\n- Contenu directement utilisable par le candidat\n\nIMPORTANT: Ta réponse DOIT contenir les 3 sections EXACTES avec leurs titres :\n- 📊 VOTRE SCORE DE COMPATIBILITÉ\n- 📝 PROPOSITION DE LETTRE DE MOTIVATION\n- 🎯 PROCHAINES ÉTAPES\nNe t'arrête pas avant la fin de la section 🎯 PROCHAINES ÉTAPES. Si une info manque, écris un contenu générique basé sur la description du poste, sans inventer le CV.\n",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "888fdab5-1595-482e-8e78-2b2321769752",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "model": "=llama3.2",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        -128,
+        208
+      ],
+      "id": "cc861723-dcf1-403b-9985-cc717bbc02f4",
+      "name": "Ollama Chat Model",
+      "credentials": {
+        "ollamaApi": {
+          "id": "IJzF0ucaEfDiyA0l",
+          "name": "Ollama account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{$node[\"Webhook\"].json.body.email}}\n",
+        "subject": "=Résultat de votre candidature: {{$node[\"Webhook\"].json.body.job_title}}\n",
+        "message": "=<pre style=\"white-space: pre-wrap; font-family: Arial, sans-serif;\">\n{{$node[\"AI Agent\"].json.output}}\n</pre>\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        352,
+        0
+      ],
+      "id": "5ab29800-247c-4ecb-a98c-6605f2402cbb",
+      "name": "Send a message",
+      "webhookId": "24267d84-c5ce-40b8-b3b9-abbd813eb6d4",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "mVYlZKVqukYACTbh",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:5678/webhook/feedback-start",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"email\": \"{{ $node['Webhook'].json.body.email }}\",\n  \"cv_id\": \"{{ $node['Webhook'].json.body.cv_id }}\",\n  \"job_id\": \"{{ $node['Webhook'].json.body.job_id }}\",\n  \"score\": \"{{ $node['Webhook'].json.body.score }}\"\n}\n\n\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        560,
+        0
+      ],
+      "id": "f8284016-2d44-4e19-b9d2-2c4ea39a8cb6",
+      "name": "HTTP Request"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send a message": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false
+  },
+  "versionId": "361c7118-6315-4e06-996c-26fa1140d02e",
+  "meta": {
+    "instanceId": "198aec01ba524767a8816a1768f32a3714e7a25582497b96106ac1accbcd4acd"
+  },
+  "id": "ejdyPoD2kQuDeZrjwaKJg",
+  "tags": []
+}
