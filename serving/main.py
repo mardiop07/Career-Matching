@@ -18,7 +18,7 @@ from pydantic import BaseModel
 from scripts.feedback_manager import init_feedback_db, save_feedback
 from scripts.retrain import run_retraining
 
-import jobs_provider
+from serving import jobs_provider
 import asyncio 
 
 import re
